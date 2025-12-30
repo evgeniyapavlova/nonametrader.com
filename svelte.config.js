@@ -5,9 +5,9 @@ import path from 'path';
 const config = {
 	kit: {
 		adapter: adapter(),
-		paths: {
-			base: process.env.NODE_ENV === 'production' ? '/nonametrader.com' : ''
-		}
+		// paths: {
+		// 	base: process.env.NODE_ENV === 'production' ? '/nonametrader.com' : ''
+		// }
 	},
 	alias: {
 		$lib: path.resolve('src/lib'),
